@@ -1,0 +1,246 @@
+{
+  "username": "uzairdeveloper223",
+  "name": "Uzair Mughal",
+  "role": "Systems architect · Security researcher · Linux contributor",
+  "location": "AJK, Pakistan",
+  "site": "uzair.is-a.dev",
+  "status": "online",
+  "header": {
+    "overline": "SYSTEMS ARCHITECT · SECURITY RESEARCHER",
+    "word1": "UZAIR",
+    "word2": "MUGHAL",
+    "tagline": "Linux kernel & GNU coreutils contributor. Low-level systems, security, full-stack.",
+    "tagline_mobile": [
+      "Linux kernel & GNU coreutils",
+      "contributor. Low-level systems,",
+      "security, full-stack."
+    ]
+  },
+  "about": {
+    "title": "about",
+    "command": "dmesg --level=info",
+    "lines": [
+      {
+        "key": "whoami",
+        "text": "uzair mughal — systems architect, security researcher",
+        "short": "uzair mughal — systems architect"
+      },
+      {
+        "key": "build",
+        "text": "low-level tools, kernel quirks and full-stack apps",
+        "short": "low-level tools, kernel quirks"
+      },
+      {
+        "key": "upstream",
+        "text": "GNU coreutils · Linux kernel · Waydroid · fastfetch",
+        "short": "GNU coreutils · Linux kernel"
+      },
+      {
+        "key": "focus",
+        "text": "C · Rust · Next.js · Android · raw sockets",
+        "short": "C · Rust · Next.js · Android"
+      },
+      {
+        "key": "init",
+        "text": "started building things · Nov 2023",
+        "short": "started building things · 2023"
+      }
+    ]
+  },
+  "stack": {
+    "title": "stack",
+    "command": "ls ~/stack",
+    "groups": [
+      {
+        "title": "LOW-LEVEL",
+        "items": [
+          {
+            "icon": "linux",
+            "label": "Linux kernel"
+          },
+          {
+            "icon": "cplusplus",
+            "label": "C / C++"
+          },
+          {
+            "icon": "rust",
+            "label": "Rust"
+          },
+          {
+            "icon": "gnubash",
+            "label": "Bash"
+          },
+          {
+            "icon": "neovim",
+            "label": "Neovim"
+          }
+        ]
+      },
+      {
+        "title": "WEB & WEB3",
+        "items": [
+          {
+            "icon": "nextdotjs",
+            "label": "Next.js"
+          },
+          {
+            "icon": "react",
+            "label": "React"
+          },
+          {
+            "icon": "typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "tailwindcss",
+            "label": "Tailwind"
+          },
+          {
+            "icon": "solidity",
+            "label": "Solidity"
+          }
+        ]
+      },
+      {
+        "title": "SECURITY & MOBILE",
+        "items": [
+          {
+            "icon": "android",
+            "label": "Android"
+          },
+          {
+            "icon": "kotlin",
+            "label": "Kotlin"
+          },
+          {
+            "icon": "python",
+            "label": "Python"
+          },
+          {
+            "icon": "kalilinux",
+            "label": "Pentesting"
+          },
+          {
+            "icon": "gnometerminal",
+            "label": "Shell tooling"
+          }
+        ]
+      }
+    ]
+  },
+  "telemetry": {
+    "title": "telemetry",
+    "command": "systemctl status profile",
+    "languages_title": "languages",
+    "languages_command": "wc -l ~/langs"
+  },
+  "activity": {
+    "title": "activity",
+    "command": "git log --since=\"1 year ago\""
+  },
+  "projects": {
+    "title": "selected works",
+    "command": "ls ~/works",
+    "items": [
+      {
+        "name": "mtpoc",
+        "url": "https://github.com/uzairdeveloper223/mtpoc",
+        "description": "Terminal UI and proofs of concept for the MediaTek mt_wifi access-point driver.",
+        "language": "Python",
+        "tags": [
+          "Python",
+          "Wi-Fi",
+          "Security"
+        ]
+      },
+      {
+        "name": "MixaBridge",
+        "url": "https://github.com/uzairdeveloper223/mixabridge",
+        "description": "Godot addon that automates Mixamo bone mapping and animation retargeting.",
+        "language": "GDScript",
+        "tags": [
+          "Godot",
+          "GDScript",
+          "Animation"
+        ]
+      },
+      {
+        "name": "Wraith",
+        "url": "https://github.com/uzairdeveloper223/Wraith",
+        "description": "Low-level Linux packet sniffer with raw socket capture and a terminal traffic map.",
+        "language": "C",
+        "tags": [
+          "C",
+          "ncurses",
+          "Raw sockets"
+        ]
+      },
+      {
+        "name": "OnionHoster",
+        "url": "https://github.com/uzairdeveloper223/OnionHoster",
+        "description": "Publish websites and TCP services over Tor on Linux and Android.",
+        "language": "Rust",
+        "tags": [
+          "Rust",
+          "Tauri",
+          "Tor"
+        ]
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "/uzairdeveloper223",
+      "url": "https://github.com/uzairdeveloper223",
+      "icon": "github"
+    },
+    {
+      "label": "GitLab",
+      "handle": "/uzairdeveloper223",
+      "url": "https://gitlab.com/uzairdeveloper223",
+      "icon": "gitlab"
+    },
+    {
+      "label": "Telegram",
+      "handle": "@mughal_x22",
+      "url": "https://t.me/mughal_x22",
+      "icon": "telegram"
+    },
+    {
+      "label": "X",
+      "handle": "@mughal_x22",
+      "url": "https://x.com/mughal_x22",
+      "icon": "x"
+    },
+    {
+      "label": "Discord",
+      "handle": "mughal_x22",
+      "url": "https://discord.com/users/mughal_x22",
+      "icon": "discord"
+    },
+    {
+      "label": "YouTube",
+      "handle": "@mughal_x22",
+      "url": "https://youtube.com/@mughal_x22",
+      "icon": "youtube"
+    },
+    {
+      "label": "Stack Overflow",
+      "handle": "/users/24131644",
+      "url": "https://stackoverflow.com/users/24131644",
+      "icon": "stackoverflow"
+    },
+    {
+      "label": "Email",
+      "handle": "contact@uzair.is-a.dev",
+      "url": "mailto:contact@uzair.is-a.dev",
+      "icon": "gmail"
+    }
+  ],
+  "footer": {
+    "line": "secure by design · open by default",
+    "host": "uzair@thinkpad",
+    "right": "uzair.is-a.dev"
+  }
+}
